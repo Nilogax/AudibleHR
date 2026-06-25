@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AudibleHR</string>
+    <string name="scan_button">Scan for HR Sensor</string>
+    <string name="status_ready">Ready — scan for an HR sensor to begin.</string>
+    <string name="notification_channel_name">AudibleHR Monitor</string>
+    <string name="notification_channel_description">Heart rate monitoring background service</string>
+</resources>
