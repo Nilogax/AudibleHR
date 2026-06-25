@@ -37,7 +37,7 @@ To use the app first activate your heart rate sensor then use the `Scan for HR s
 
 Adjust the `Alert start` slider to the heart rate where you want the phone to start beeping, then adjust the `Max HR` slider to the upper end of your desired heart rate range.  Once your heart rate reaches `Max HR` the phone will emit a continuous tone.
 
-The `Trend window` slider adjusts the time period that is used to determine your heart rate trend - if the trend shows an increasing heart rate the phone will use a high pitch tone, and if it is decreasing the phone will use a lower pitch tone.
+The `Trend window` slider adjusts the time period that is used to determine your heart rate trend - if the trend shows an increasing heart rate the phone will use a high pitch tone, and if it is decreasing the phone will use a lower pitch tone.  A shorter window will react quicker than a longer window, but a longer window will give a more stable trend indication than a short window which may be 'jumpy' if your heart rate is fluctuating a small amount.
 
 Toggle the `Test mode` switch to bring up a `Simulated HR` slider that will allow you to experiment with the settings without having a heart rate sensor paired.
 
